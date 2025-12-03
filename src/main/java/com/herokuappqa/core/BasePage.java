@@ -21,25 +21,25 @@ public class BasePage {
         js = (JavascriptExecutor) driver;
     }
 
-    public void scrollWithJS(int x, int y){
+    public void scrollWithJS(int x, int y) {
         js.executeScript("window.scrollBy(" + x + "," + y + ")");
     }
 
-    public void clickWithJS(WebElement element, int x, int y){
+    public void clickWithJS(WebElement element, int x, int y) {
         scrollWithJS(x, y);
         click(element);
     }
 
-    public void typeWithJS(WebElement element, String text, int x, int y){
+    public void typeWithJS(WebElement element, String text, int x, int y) {
         scrollWithJS(x, y);
         type(element, text);
     }
 
-    public void click(WebElement element){
+    public void click(WebElement element) {
         element.click();
     }
 
-    public void type(WebElement element, String text){
+    public void type(WebElement element, String text) {
         if (text != null) {
             click(element);
             element.clear();
@@ -65,4 +65,5 @@ public class BasePage {
     public boolean isContains(String text, WebElement element) {
         return element.getText().contains(text);
     }
+
 }

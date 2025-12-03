@@ -15,6 +15,8 @@ public class HomePage extends BasePage {
     }
 
     public boolean isExampleAvailable(String exampleName) {
-        return driver.findElements(By.linkText(exampleName)).size() > 0;
+        return !driver.findElements(By.linkText(exampleName)).isEmpty();
     }
+
+
 }
