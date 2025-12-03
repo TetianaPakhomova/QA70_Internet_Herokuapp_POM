@@ -72,8 +72,8 @@ public class AlertsFrameWindowsTests extends TestBase {
 
         var editorBody = driver.findElement(By.id("tinymce"));
 
-        editorBody.sendKeys(Keys.chord(Keys.CONTROL, "a")); // выделяем всё
-        editorBody.sendKeys(Keys.DELETE);                   // удаляем текст
+        editorBody.sendKeys(Keys.chord(Keys.CONTROL, "a"));
+        editorBody.sendKeys(Keys.DELETE);
 
         editorBody.sendKeys("Test text in iframe");
 
@@ -100,7 +100,7 @@ public class AlertsFrameWindowsTests extends TestBase {
         String newWindowText = driver.findElement(By.tagName("h3")).getText();
         assertEquals("New Window", newWindowText);
 
-        driver.close(); // закрываем новое окно
-        driver.switchTo().window(originalWindow); // возвращаемся в исходное
+        driver.close();
+        driver.switchTo().window(originalWindow);
     }
 }

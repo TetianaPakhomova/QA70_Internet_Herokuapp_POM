@@ -30,6 +30,6 @@ public class AddRemoveElementsPage extends BasePage {
 
     public int getDeleteButtonsCount() {
         List<WebElement> buttons = driver.findElements(deleteButtons);
-        return buttons.size(); // вернёт 0, если кнопок нет
+        return buttons.size();
     }
 }
