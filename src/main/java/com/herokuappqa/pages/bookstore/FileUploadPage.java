@@ -1,9 +1,12 @@
 package com.herokuappqa.pages.bookstore;
 
 import com.herokuappqa.core.BasePage;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+
+import java.util.List;
 
 public class FileUploadPage extends BasePage {
 
@@ -50,5 +53,9 @@ public class FileUploadPage extends BasePage {
 
     public boolean isPageTitleCorrect() {
         return pageTitle.getText().contains("File Upload");
+    }
+
+    public List<WebElement> getAllButtons() {
+        return driver.findElements(By.xpath("//button | //input[@type='submit']"));
     }
 }
